@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Our Valentine Album</title>
+<title>My Jaanu</title>
 <meta name="claude:search" content="A Valentine’s Day photo album website. Visitors browse captioned keepsake photos, open them full screen and read a love letter. Deep rose pages with tilted instant-photo prints.">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@1,9..144,400;0,9..144,400&display=swap" rel="stylesheet">
 <style>
@@ -68,7 +68,7 @@ figure .media>*{pointer-events:none}figure button{padding:0;overflow:hidden}
 <script>
 // Add files next to index.html: image1.jpeg, image2.jpeg ... and video1.mp4, video2.mp4 ...
 // Number them without gaps. Captions are optional and follow the card order.
-const CAPTIONS=["The day we met","Our first date","That little trip","Your best smile","Just us two","Many more to come"];
+const CAPTIONS=["Don't have the day we met photo","Really Love you Jaanu","Happiest memories with you","I'm always your Bubble Tea","Just us two","Hope we met again :)"];
 const tints=["#b07a52","#8a5a3c","#d9828f","#7b6a9c","#7f9460","#5c3a28"];
 const exists=u=>fetch(u,{method:"HEAD"}).then(r=>r.ok).catch(()=>false);
 const find=async(base,exts)=>{const out=[];for(let n=1;n<=100;n++){let hit;for(const x of exts){const u=base+n+x;if(await exists(u)){hit=u;break}}if(!hit)break;out.push(hit)}return out};
